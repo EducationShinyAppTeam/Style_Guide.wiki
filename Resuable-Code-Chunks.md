@@ -141,45 +141,44 @@ In the UI:
                             offset = 0,
                             
                             p("Number of songs:"),
-                            column(
-                                4,
-                                offset = 0,
-                                
-                                # Inputs for the probabilites of each music type
-                                numericInput(
-                                    "s1",
-                                    "Jazz",
-                                    1,
-                                    min = 0,
-                                    max = 200,
-                                    step = 1
-                                ),
-                                numericInput(
-                                    "s2",
-                                    "Rock",
-                                    1,
-                                    min = 0,
-                                    max = 200,
-                                    step = 1
-                                ),
-                                numericInput(
-                                    "s3",
-                                    "Country",
-                                    1,
-                                    min = 0,
-                                    max = 200,
-                                    step = 1
-                                ),
-                                numericInput(
-                                    "s4",
-                                    "Hip-hop",
-                                    1,
-                                    min = 0,
-                                    max = 200,
-                                    step = 1
-                                )
-                            )
-                        ),
+                            # Inputs for the probabilites of each music type
+                    numericInput(
+                      "s1",
+                      "Jazz",
+                      1,
+                      min = 0,
+                      max = 200,
+                      step = 1,
+                      width="75px"
+                    ),
+                    numericInput(
+                      "s2",
+                      "Rock",
+                      1,
+                      min = 0,
+                      max = 200,
+                      step = 1,
+                      width="75px"
+                    ),
+                    numericInput(
+                      "s3",
+                      "Country",
+                      1,
+                      min = 0,
+                      max = 200,
+                      step = 1,
+                      width="75px"
+                    ),
+                    numericInput(
+                      "s4",
+                      "Hip-hop",
+                      1,
+                      min = 0,
+                      max = 200,
+                      step = 1,
+                      width="75px"
+                  )
+                ),
                         
                     ) #This parenthesis ends the iPod Shuffle Conditional Panel
                     
